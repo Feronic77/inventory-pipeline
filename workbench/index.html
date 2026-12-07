@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Inventory Import Monitor</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css">
+<script src="app.js" defer></script><script src="motion.js" defer></script></head>
+<body><main><header><h1>Inventory Import Monitor</h1><p>Run the Python tool with sample data and inspect the results.</p></header>
+<section id="stock">
+<div><h2>Inventory Import Monitor</h2><p>Edit either CSV batch, then see which rows are accepted or rejected.</p>
+<form data-tool="stock"><label>North lab<textarea name="north" required maxlength="8000" rows="5">item,location,quantity
+usb-c,north lab,5
+arduino,north lab,2
+broken,north lab,unknown</textarea></label>
+<label>South lab<textarea name="south" required maxlength="8000" rows="4">item,location,quantity
+usb-c,south lab,4
+arduino,south lab,3</textarea></label>
+<button>Import batches</button></form></div><div class="result" aria-label="Import results" aria-live="polite">Run an import to inspect its output.</div>
+</section>
+</main></body></html>

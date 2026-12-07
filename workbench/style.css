@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+:root { font: 1rem/1.55 system-ui,sans-serif; color:#1d293d; background:#edf2f8; }
+body { margin:0; }
+main { width:min(calc(100% - 2rem),70rem); margin:2rem auto 4rem; }
+header { padding:clamp(1.25rem,5vw,4rem); color:white; background:radial-gradient(ellipse at 95% 18%,#465db3,#1b2851 64%); border-radius:1rem; }
+h1 { font:500 clamp(2.45rem,6vw,5rem)/1.04 Georgia,serif; letter-spacing:-.04em; margin:0; }
+header p { margin:.65rem 0; color:#ecf0ff; }
+nav { display:flex; flex-wrap:wrap; gap:.45rem .7rem; margin-block:1.2rem; }
+nav a { color:#243b75; background:#dae6fb; border-radius:.4rem; padding:.45rem .7rem; text-decoration:none; font-weight:650; }
+nav a:hover { text-decoration:underline; }
+section { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr); gap:clamp(.8rem,3vw,2rem); padding:clamp(1rem,3vw,1.7rem); margin-bottom:1rem; border-radius:.7rem; border:1px solid #cbd8ea; background:#fff; }
+h2,h3,h4 { margin:.15rem 0 .5rem; line-height:1.25; }
+p { margin:.35rem 0 .85rem; }
+label { display:block; font-weight:650; margin-top:.6rem; }
+textarea,select { display:block; width:100%; font:inherit; background:#fff; color:inherit; padding:.55rem; border-radius:.35rem; border:1px solid #6c7d98; resize:vertical; }
+textarea[name=north],textarea[name=south] { font-family:Consolas,monospace; }
+button { font:inherit; color:#fff; font-weight:650; background:#254781; border:0; border-radius:.35rem; padding:.55rem .8rem; margin-top:.75rem; cursor:pointer; }
+button:disabled { opacity:.7; cursor:wait; }
+:focus-visible { outline:3px solid #7d4db2; outline-offset:3px; }
+.result { min-width:0; padding:.85rem; background:#f0f5ff; border:1px solid #d9e4f9; border-radius:.5rem; overflow-wrap:anywhere; }
+.table-wrap { overflow-x:auto; margin-bottom:.8rem; }
+table { width:100%; border-collapse:collapse; }
+td,th { padding:.35rem .4rem; border-bottom:1px solid #cfddf2; text-align:left; }
+@media(max-width:690px) { section { grid-template-columns:1fr; } main { margin-top:1rem; } }
