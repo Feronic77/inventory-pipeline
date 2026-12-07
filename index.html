@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Inspect what happens when two stock CSV batches contain a mix of valid and invalid rows."><title>Inventory Import Monitor | Live demo</title>
+<link rel="stylesheet" href="demo.css"><link rel="stylesheet" href="motion.css">
+<script src="demo.js" defer></script><script src="motion.js" defer></script></head>
+<body class="importer"><a class="skip" href="#content">Skip to content</a>
+<header class="topbar"><div class="shell"><a class="brand" href="./"><span aria-hidden="true">I</span>Inventory Import Monitor</a>
+<nav aria-label="Project links"><a href="https://feronic77.github.io/project-demos/">All demos</a><a href="https://github.com/Feronic77/inventory-pipeline">Source</a></nav></div></header>
+<main class="shell" id="content">
+<section class="hero"><div><p class="eyebrow">Data engineering</p><h1>Import workspace</h1><p>Inspect what happens when two stock CSV batches contain a mix of valid and invalid rows.</p></div><p class="runtime" id="runtime-status" role="status">Starting Python</p></section>
+<div class="workspace">
+<section class="surface input-panel"><h2>Sample input</h2><p class="hint">Edit a quantity or fix the rejected row, then import again. Each run starts with a fresh sample database.</p>
+<form data-tool="stock"><div class="batch"><label for="north">North lab CSV</label><textarea id="north" name="north" required maxlength="8000" rows="5" spellcheck="false">item,location,quantity
+usb-c,north lab,5
+arduino,north lab,2
+broken,north lab,unknown</textarea></div>
+<div class="batch"><label for="south">South lab CSV</label><textarea id="south" name="south" required maxlength="8000" rows="5" spellcheck="false">item,location,quantity
+usb-c,south lab,4
+arduino,south lab,3</textarea></div><div class="actions"><button type="submit">Load CSV batches</button><button type="reset" class="quiet">Reset sample</button></div></form></section>
+<section class="surface result-panel"><h2>Results</h2><p class="hint">Results are calculated in your browser.</p><div class="result" aria-live="polite" aria-busy="true">Starting Python in your browser…</div></section>
+</div>
+<footer>Python runs locally in this page. These demos use sample records.</footer>
+</main></body></html>

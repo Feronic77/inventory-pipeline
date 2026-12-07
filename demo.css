@@ -1,0 +1,55 @@
+*{box-sizing:border-box}
+:root{font:1rem/1.55 "Segoe UI",system-ui,sans-serif;color:#202b3f;background:#edf2f8;--accent:#314f86;--deep:#233c6d;--tint:#dce7fa;--line:#d6dfeb;--muted:#526177;--panel:#fff;--hero:#273e68}
+body{margin:0;min-height:100vh;background:linear-gradient(142deg,var(--tint),#f8fafb 52%)}
+.triage{--accent:#5d4489;--deep:#483172;--tint:#eae0fa;--line:#e0d7eb;--hero:#4a346f}
+.doctor{--accent:#28604b;--deep:#1f4a39;--tint:#dcece0;--line:#d3e3d8;--hero:#244d3e}
+.backup{--accent:#885031;--deep:#743d22;--tint:#f5e7dc;--line:#ebdccc;--hero:#65422f}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3,h4{line-height:1.12;letter-spacing:-.025em}
+a{color:inherit;text-underline-offset:.23em}
+button,textarea,select{font:inherit}
+.shell{width:min(100% - 2.5rem,73rem);margin-inline:auto}
+.skip{position:absolute;top:.5rem;left:.5rem;padding:.5rem;background:#fff;z-index:2;translate:0 -160%}
+.skip:focus{translate:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.topbar{background:#ffffffed;border-bottom:1px solid var(--line)}
+.topbar .shell,.topbar nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.55rem 1.1rem}
+.topbar .shell{min-height:4rem;padding-block:.65rem}
+.topbar a{font-weight:650;text-decoration:none}
+.topbar a:hover{text-decoration:underline}
+.brand{display:inline-flex;gap:.55rem;align-items:center}
+.brand span{display:grid;place-items:center;width:2rem;height:2rem;border-radius:.52rem;background:var(--accent);color:white}
+.hero{position:relative;isolation:isolate;display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:.8rem 2rem;overflow:hidden;margin:1.4rem 0 1rem;padding:clamp(1.3rem,4vw,3.1rem);border-radius:1rem;background:var(--hero);color:white}
+.hero::after{content:"";position:absolute;z-index:-1;top:-14rem;right:-5rem;width:32rem;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 26px,#ffffff35 27px 28px)}
+.eyebrow{font-size:.87rem;font-weight:700;letter-spacing:.055em;color:#f2efff}
+.hero h1{font-size:clamp(2.5rem,6vw,5rem);margin:.3rem 0 .52rem}
+.hero p:not(.eyebrow){color:#f0f3fb;max-width:36rem}
+.hero .runtime{border:1px solid #ffffff70;background:#ffffff18;border-radius:2rem;padding:.24rem .65rem;white-space:nowrap;font-size:.88rem}
+.hero .runtime[data-state=ready]{background:#fff;color:var(--deep)}
+.hero .runtime[data-state=error]{background:#ffe5d9;color:#5c2c19}
+.workspace{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:1rem;align-items:start}
+.surface{min-width:0;padding:clamp(1rem,2.6vw,1.55rem);border:1px solid var(--line);border-radius:.8rem;background:var(--panel);box-shadow:0 8px 24px #26334b0c}
+.surface h2{font-size:1.55rem;margin-bottom:.42rem}
+.hint,footer{color:var(--muted)}
+form{margin-top:.8rem}
+label{display:block;margin:.55rem 0 .25rem;font-weight:660}
+textarea,select{width:100%;border:1px solid #a1afc2;border-radius:.45rem;padding:.56rem;background:#f9fafc;color:inherit}
+textarea{resize:vertical}
+.batch textarea{font-family:Consolas,monospace;font-size:.9rem}
+.actions,.examples{display:flex;flex-wrap:wrap;gap:.48rem;margin-top:.7rem}
+button{cursor:pointer;min-height:2.5rem;border:1px solid var(--accent);border-radius:.48rem;padding:.4rem .7rem;background:var(--accent);color:white;font-weight:660}
+button:hover{background:var(--deep)}
+button:disabled{opacity:.6;cursor:wait}
+button.quiet{border-color:var(--line);background:#fff;color:var(--deep)}
+button.quiet:hover{background:var(--tint)}
+.examples button{font-size:.89rem;min-height:2.1rem}
+.result{min-height:8rem;margin-top:.8rem;padding:.85rem .95rem;border-radius:.65rem;background:var(--tint);overflow-wrap:anywhere}
+.result h3{font-size:1.25rem}
+.result h3,.result h4{margin:.4rem 0 .45rem}
+.result p{margin:.2rem 0 .65rem}
+.table-wrap{overflow-x:auto;margin:.45rem 0 .8rem}
+table{width:100%;border-collapse:collapse;background:#ffffff85;border-radius:.4rem;overflow:hidden}
+td,th{text-align:left;padding:.42rem .52rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.87rem;color:var(--deep)}
+footer{padding:1.1rem 0 2rem;font-size:.93rem}
+@media(max-width:720px){.workspace{grid-template-columns:1fr}.shell{width:calc(100% - 1.5rem)}}
